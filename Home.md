@@ -4,7 +4,7 @@ The QuestradeReconcile macro is python code that uses the Questrade application 
 
 This script is meant to be run infrequently to help provide a dashboard view when, for example, re-balancing a portfolio. It is not meant to track real time market conditions.
 
-![Run Questrade Reconcile Macro](https://github.com/kerouac01850/questrade-reconcile/Documentation/RunQuestradeMacro.png)
+![Run Questrade Reconcile Macro](https://github.com/kerouac01850/questrade-reconcile/blob/master/Documentation/RunQuestradeMacro.png)
 
 # ROADMAP (TODO)
 
@@ -12,4 +12,4 @@ This script is meant to be run infrequently to help provide a dashboard view whe
 2. Setup is too complicated and needs to be simplified.
 3. Included Sample spreadsheet file is minimal. A more fully featured dashboard would be a lot more useful.
 
-![Portfolio Dashboard View](https://github.com/kerouac01850/questrade-reconcile/Documentation/PortfolioDashboardView.png.png)
+![Portfolio Dashboard View](https://github.com/kerouac01850/questrade-reconcile/blob/master/Documentation/PortfolioDashboardView.png)
