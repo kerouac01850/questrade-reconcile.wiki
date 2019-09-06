@@ -1,0 +1,15 @@
+Welcome to the questrade-reconcile wiki!
+
+The QuestradeReconcile macro is python code that uses the Questrade application programming interface (API) to fetch account, position, balance, equity, 30 day activity, and dividend data into a LibreOffice spreadsheet file.
+
+This script is meant to be run infrequently to help provide a dashboard view when, for example, re-balancing a portfolio. It is not meant to track real time market conditions.
+
+![Run the QuestradeReconcile Python Macro](Documentation/RunQuestradeMacro.png?raw=True "Run the QuestradeReconcile Python Macro")
+
+# ROADMAP (TODO)
+
+1. Underlying questrade-api-1.0.3 library missing support for Rate limit headers and Exceeding limits.
+2. Setup is too complicated and needs to be simplified.
+3. Included Sample spreadsheet file is minimal. A more fully featured dashboard would be a lot more useful.
+
+![Portfolio Dashboard View](Documentation/PortfolioDashboardView.png?raw=True "Portfolio Dashboard View")
