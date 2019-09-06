@@ -6,7 +6,7 @@ This script is meant to be run infrequently to help provide a dashboard view whe
 
 ![Run Questrade Reconcile Macro](https://github.com/kerouac01850/questrade-reconcile/blob/master/Documentation/RunQuestradeMacro.png)
 
-# ROADMAP (TODO)
+# Roadmap (TODO)
 
 1. Underlying questrade-api-1.0.3 library missing support for Rate limit headers and Exceeding limits.
 2. Setup is too complicated and needs to be simplified.
