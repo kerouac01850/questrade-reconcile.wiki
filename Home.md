@@ -8,8 +8,11 @@ This script is meant to be run infrequently to help provide a dashboard view whe
 
 # Roadmap (TODO)
 
-1. Underlying questrade-api-1.0.3 library missing support for Rate limit headers and Exceeding limits.
-2. Setup is too complicated and needs to be simplified: Fork questrade-api-1.0.3  & make sub-project. Fix exception handling (there basically is none). Embed the macro directly into the spreadsheet file.
+1. Underlying questrade-api-1.0.3 library missing support for Rate limit headers and Exceeding limits. (DONE)
+2. Setup is too complicated and needs to be simplified:
+   a) Fork questrade-api-1.0.3  & make sub-project. (DONE)
+   b) Fix exception handling: there basically is none. (DONE).
+   c) Embed the macro directly into the sample spreadsheet file. (IN PROGRESS)
 3. Included Sample spreadsheet file is minimal. A more fully featured dashboard would be a lot more useful.
 
 ![Portfolio Dashboard View](https://github.com/kerouac01850/questrade-reconcile/blob/master/Documentation/PortfolioDashboardView.png)
