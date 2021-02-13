@@ -8,11 +8,12 @@ This script is meant to be run infrequently to help provide a dashboard view whe
 
 # Roadmap (TODO)
 
-1. Underlying questrade-api-1.0.3 library missing support for Rate limit headers and Exceeding limits. (DONE)
-2. Setup is too complicated and needs to be simplified:
-   a) Fork questrade-api-1.0.3  & make sub-project. (DONE)
-   b) Fix exception handling: there basically is none. (DONE).
-   c) Embed the macro directly into the sample spreadsheet file. (IN PROGRESS)
-3. Included Sample spreadsheet file is minimal. A more fully featured dashboard would be a lot more useful.
+1. Setup is too complicated and needs to be simplified:
+   a) Embed the macro directly into the sample spreadsheet file. (IN PROGRESS) Not really a priority.
+2. Included Sample spreadsheet file is minimal. A more fully featured dashboard would be a lot more useful. (IN PROGRESS) Not really a priority.
+
+The dashboard view is implemented and has been fully functional for over a year. The dashboard Spreadsheet is not currently submitted although the underlying LibreOffice BASIC macros that make the dashboard function are here. Anyone with the required programming knowledge could make a secure and useful dashboard Spreadsheet using the submitted code.
+
+This repository is not meant to offer a turnkey application but instead is a useful reference. Nobody ought to allow any application, including this one, access to the Questrade API without first being able to completely understand and audit the code.
 
 ![Portfolio Dashboard View](https://github.com/kerouac01850/questrade-reconcile/blob/master/Documentation/PortfolioDashboardView.png)
