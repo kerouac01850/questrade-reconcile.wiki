@@ -8,7 +8,7 @@ This script is meant to be run infrequently to help provide a dashboard view whe
 
 # Roadmap (TODO)
 
-1 .Included Sample spreadsheet file is minimal. A more fully featured dashboard would be a lot more useful. (IN PROGRESS) Not really a priority.
+1. Included Sample spreadsheet file is minimal. A more fully featured dashboard would be a lot more useful. (IN PROGRESS) Not really a priority.
 2. Document the included LibreBasic macros. They really speed up cross indexed lookup and summarization of position, equities, and activities sheets.
 
 The dashboard view is implemented and has been fully functional for over a year. The dashboard Spreadsheet is not currently submitted although the underlying LibreOffice BASIC macros that make the dashboard function are here. Anyone with the required spreadsheet knowledge could make a secure and useful dashboard using the submitted code.
